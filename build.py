@@ -654,7 +654,7 @@ def build_sitemap():
         encoding="utf-8",
     )
     (ROOT / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8"
+        f"User-agent: *\nAllow: /\n\nUser-agent: AhrefsSiteAudit\nDisallow: /\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8"
     )
     print(f"built sitemap ({len(urls)} urls) + robots.txt")
 

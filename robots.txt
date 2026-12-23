@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+User-agent: AhrefsSiteAudit
+Disallow: /
+
 Sitemap: https://art.samcbarth.com/sitemap.xml
